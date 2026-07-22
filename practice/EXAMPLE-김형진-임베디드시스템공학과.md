@@ -26,3 +26,5 @@ PR 정보(예시)
 
 PR 정보(예시, 수업과 내용이 상이함. 수업 내용을 기준으로 작성 할 것)
 - 링크:  https://github.com/EliseEgkart/github_tutorial_UNITA_2026/pull/7
+
+수정
